@@ -1,3 +1,5 @@
+
+
 # MetroFlow: Human Mobility Datasets in the Complex Metro System of Shanghai
 
 MetroFlow is an open-sourced, city-scale metro flow dataset, covering the period of May-August 2017 and 302 metro stations in Shanghai, China. This codebase contains Jupyter notebooks utilized during dataset organization and analyses.
@@ -23,7 +25,6 @@ The project follows a sequential workflow:
 - **results/**: Stores analysis results
 - **tool/**: Includes tool scripts for metadata acquisition and data processing
 - **Data/**: Homes for data files 
-
 
 
 
@@ -53,7 +54,7 @@ Please cite the paper if you use this repository in your research:
 
 ```bibtex
 @article{sun2025human,
-  title={Human mobility datasets in the complex metro system of shanghai},
+  title={Human mobility datasets in the complex metro system of Shanghai},
   author={Sun, Peiyan and Yang, Jinming and Huang, Zongyuan and Huang, Shaoyu and Xu, Shengyuan and Wang, Weipeng and Guo, Wenxuan and Feng, Yuting and Zhai, Xi and Yang, Tao and others},
   journal={Scientific Data},
   volume={12},
@@ -62,4 +63,4 @@ Please cite the paper if you use this repository in your research:
   year={2025},
   publisher={Nature Publishing Group}
 }
-、、、
+```
